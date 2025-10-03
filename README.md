@@ -51,8 +51,8 @@ class ThomazLima:
   <img src="https://github-profile-trophy.vercel.app/?username=Thomazrlima&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=radical&show_icons=true&count_private=true" width="49%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=radical" width="49%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=radical&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=radical" width="51%" alt="GitHub Streak" />
   
   <br><br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thomazrlima&theme=radical&langs_count=8&layout=compact&card_width=540" alt="Most Used Languages" />

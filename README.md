@@ -2,7 +2,7 @@
   <img src="./assets/profile-header.svg" width="100%" alt="Thomaz Lima — Engenharia de Dados e Ciência da Computação, Recife, Brasil" />
 </div>
 
-## <img width="45" alt="Logo Lima" src="https://raw.githubusercontent.com/Thomazrlima/Thomazrlima.github.io/main/images/sitelogo.png"> Sobre Mim
+## <img width="34" alt="Logo Lima" src="./assets/lima-white.svg"> Sobre Mim
 
 <img align="right" width="300" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
 

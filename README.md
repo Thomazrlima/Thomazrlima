@@ -38,7 +38,6 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sparksql-dark.svg" width="48" height="48" alt="Spark SQL" />
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL, SQLite" />
   
-  <br><br>
   <h3>📈 Ciência de Dados & Analytics</h3>
   <img src="https://skillicons.dev/icons?i=r" alt="R" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="48" height="48" alt="Pandas" />
@@ -47,13 +46,11 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/matplotlib-dark.svg" width="48" height="48" alt="Matplotlib" />
   <img src="./assets/powerbi-tile.svg" width="48" height="48" alt="Power BI" />
 
-  <br><br>
   <h3>💻 Desenvolvimento & Ferramentas</h3>
   <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,java,spring,django,fastapi" alt="Git, GitHub, Docker, GitHub Actions, Java, Spring, Django, FastAPI" />
   <br>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,c,cpp" alt="HTML, CSS, JavaScript, TypeScript, React, C, C++" />
   
-  <br><br>
   <h3>📚 Estudando Atualmente</h3>
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mlflow-dark.svg" width="48" height="48" alt="MLflow / MLOps" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/delta-dark.svg" width="48" height="48" alt="Delta Lake" />

@@ -19,8 +19,6 @@
 
 ---
 
-## <div align="center">🛠️ Stack de Dados & Tecnologias</div>
-
 <div align="center">
   <h3>📊 Engenharia de Dados & Cloud</h3>
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/databricks-dark.svg" width="48" height="48" alt="Databricks" />
@@ -53,8 +51,6 @@
 <!-- Ícones: Skill Icons (tandpfun e LelouchFR, MIT), Azure Data Factory (Devicon), Power BI (Microsoft PowerBI-Icons, CC BY 4.0). -->
 
 ---
-
-## <div align="center">📊 Estatísticas do GitHub</div>
 
 <div align="center">
   <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />

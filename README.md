@@ -65,5 +65,5 @@
   <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=dark&background=0D1117&ring=0494EA&fire=0494EA&currStreakLabel=0494EA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=30363D" width="51%" alt="GitHub Streak" />
   
   <br><br>
-  <img src="./assets/profile-gitblock.svg" width="100%" alt="Calendário de contribuições Git Block (LEGO)" />
+  <img src="./assets/profile-gitblock-horizontal.svg" width="100%" alt="Calendário de contribuições Git Block (LEGO)" />
 </div>

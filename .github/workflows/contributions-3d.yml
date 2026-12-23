@@ -25,6 +25,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Render public contribution calendar
         run: python3 scripts/update_contributions.py
       - name: Commit only changed calendar
@@ -34,4 +37,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- assets/contributions-3d.svg
           git commit -m "chore: refresh 3D contribution calendar"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main

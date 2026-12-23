@@ -17,7 +17,7 @@
   </tr>
 </table>
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/thomazrlima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://thomazrlima.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0494EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 </p>

@@ -40,10 +40,10 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
       <a href="https://github.com/Thomazrlima/apex-reader">Repositório</a> · <a href="https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site">Ler APEX</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Thomazrlima/ForgeFit">ForgeFit</a></h3>
-      <p>Sistema de gestão de academias com aulas, treinos, reservas, controle de frequência e funcionalidades de engajamento. Projeto em equipe com Design Patterns.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>Design Patterns</code></p>
-      <a href="https://github.com/Thomazrlima/ForgeFit">Repositório</a>
+      <h3><a href="https://github.com/Taverna-Hub/Projeto-AVD">Pipeline Meteorológico — INMET</a></h3>
+      <p>Pipeline de dados meteorológicos de Pernambuco, da ingestão e armazenamento à previsão de temperatura horária e visualização em dashboards interativos.</p>
+      <p><code>FastAPI</code> <code>MinIO</code> <code>PostgreSQL</code> <code>MLflow</code> <code>Docker</code></p>
+      <a href="https://github.com/Taverna-Hub/Projeto-AVD">Repositório</a>
     </td>
   </tr>
   <tr>

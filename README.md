@@ -6,14 +6,13 @@
 
 <img align="right" width="300" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
 
-Graduando em **Ciência da Computação** na [CESAR School](https://github.com/CESARBR), com mobilidade acadêmica concluída na [Universidade do Algarve](https://www.ualg.pt/), em Portugal.
+<p align="justify">Graduando em <strong>Ciência da Computação</strong> na <a href="https://github.com/CESARBR">CESAR School</a>, com mobilidade acadêmica concluída na <a href="https://www.ualg.pt/">Universidade do Algarve</a>, em Portugal.</p>
 
-Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, processos ETL/ELT e soluções analíticas. Tenho interesse em ciência de dados, aprendizado de máquina e desenvolvimento de produtos.
+<p align="justify">Atualmente, atuo em <strong>Engenharia de Dados na Visagio</strong>, desenvolvendo e modernizando pipelines e processos ETL/ELT com Databricks, PySpark e SQL. Tenho interesse em ciência de dados, aprendizado de máquina e desenvolvimento de produtos.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/thomazrlima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://thomazrlima.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0494EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
-  <a href="https://github.com/Thomazrlima?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 </p>
 
 ---
@@ -63,7 +62,7 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
   <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=dark&background=0D1117&ring=0494EA&fire=0494EA&currStreakLabel=0494EA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=30363D" width="51%" alt="GitHub Streak" />
   
   <br><br>
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Thomazrlima&custom_title=Atividade%20no%20GitHub&bg_color=0D1117&color=C9D1D9&line=0494EA&point=66C5FF&area_color=0494EA&title_color=0494EA&area=true" width="95%" alt="Activity Graph">
+  <img src="./assets/contributions-3d.svg" width="100%" alt="Calendário 3D de contribuições visíveis no GitHub" />
 </div>
 
 ---

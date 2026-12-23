@@ -1,0 +1,37 @@
+name: Update 3D contribution calendar
+
+on:
+  schedule:
+    - cron: '13 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_contributions.py'
+      - '.github/workflows/contributions-3d.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contributions-3d
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public contribution calendar
+        run: python3 scripts/update_contributions.py
+      - name: Commit only changed calendar
+        run: |
+          git diff --quiet -- assets/contributions-3d.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/contributions-3d.svg
+          git commit -m "chore: refresh 3D contribution calendar"
+          git push

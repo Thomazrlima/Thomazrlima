@@ -20,14 +20,14 @@
 ---
 
 <div align="center">
-  <h3>📊 Engenharia de Dados & Cloud</h3>
+  <h3><img src="./assets/icon-data.svg" width="19" alt="" /> Engenharia de Dados & Cloud</h3>
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/databricks-dark.svg" width="48" height="48" alt="Databricks" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pyspark-dark.svg" width="48" height="48" alt="PySpark" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sparksql-dark.svg" width="48" height="48" alt="Spark SQL" />
   <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,azure" alt="Python, PostgreSQL, MySQL, SQLite, Azure" />
   <img src="./assets/adf-tile.svg" width="48" height="48" alt="Azure Data Factory" />
 
-  <h3>📈 Ciência de Dados & Analytics</h3>
+  <h3><img src="./assets/icon-analytics.svg" width="19" alt="" /> Ciência de Dados & Analytics</h3>
   <img src="https://skillicons.dev/icons?i=r" alt="R" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="48" height="48" alt="Pandas" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" width="48" height="48" alt="NumPy" />
@@ -35,12 +35,12 @@
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/matplotlib-dark.svg" width="48" height="48" alt="Matplotlib" />
   <img src="./assets/powerbi-tile.svg" width="48" height="48" alt="Power BI" />
 
-  <h3>💻 Desenvolvimento & Ferramentas</h3>
+  <h3><img src="./assets/icon-development.svg" width="19" alt="" /> Desenvolvimento & Ferramentas</h3>
   <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,java,spring,django,fastapi" alt="Git, GitHub, Docker, GitHub Actions, Java, Spring, Django, FastAPI" />
   <br>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,c,cpp" alt="HTML, CSS, JavaScript, TypeScript, React, C, C++" />
   
-  <h3>📚 Estudando Atualmente</h3>
+  <h3><img src="./assets/icon-learning.svg" width="19" alt="" /> Estudando Atualmente</h3>
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mlflow-dark.svg" width="48" height="48" alt="MLflow / MLOps" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/delta-dark.svg" width="48" height="48" alt="Delta Lake" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gemini-dark.svg" width="48" height="48" alt="Gemini / IA aplicada" />

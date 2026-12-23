@@ -82,26 +82,6 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 ---
 
-## <div align="center">🌟 Projetos em Destaque</div>
-
-<div align="center">
-  <a href="https://github.com/Thomazrlima/apex-reader" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thomazrlima&repo=apex-reader&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&description_lines_count=3" width="49%" alt="APEX Reader"/>
-  </a>
-  <a href="https://github.com/Taverna-Hub/Kreature" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Taverna-Hub&repo=Kreature&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&description_lines_count=3" width="49%" alt="Kreature"/>
-  </a>
-  <br><br>
-  <a href="https://github.com/Voltz-Corp/Projetos-6-Saltim" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Voltz-Corp&repo=Projetos-6-Saltim&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&description_lines_count=3" width="49%" alt="Saltim Café"/>
-  </a>
-  <a href="https://github.com/Thomazrlima/ForgeFit" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thomazrlima&repo=ForgeFit&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&description_lines_count=3" width="49%" alt="ForgeFit"/>
-  </a>
-</div>
-
----
-
 <div align="center">
   <br>
   <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python para Ciência de Dados" />

@@ -7,8 +7,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/render_lego_calendar.py'
       - '.github/workflows/contributions-3d.yml'
-      - 'scripts/compact_gitblock.py'
 
 permissions:
   contents: read
@@ -21,27 +21,6 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Render official Git Block calendar
-        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: Thomazrlima
-      - name: Preserve only the requested Git Block image
-        uses: actions/upload-artifact@v4
-        with:
-          name: gitblock
-          path: profile-3d-contrib/profile-gitblock.svg
-          if-no-files-found: error
-          retention-days: 1
-
-  publish:
-    needs: render
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
     permissions:
       contents: write
     steps:
@@ -49,27 +28,14 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/download-artifact@v4
-        with:
-          name: gitblock
-          path: ${{ runner.temp }}/gitblock
-      - name: Validate and update the public image
+      - name: Render public contribution calendar in approved LEGO layout
+        run: python3 scripts/render_lego_calendar.py
+      - name: Commit only changed calendar
         run: |
-          python3 - <<'PY'
-          import os
-          from pathlib import Path
-          import xml.etree.ElementTree as ET
-          src = Path(os.environ["RUNNER_TEMP"]) / "gitblock" / "profile-gitblock.svg"
-          root = ET.parse(src).getroot()
-          assert root.tag.endswith("svg") and src.stat().st_size > 10000
-          for element in root.iter():
-              assert not element.tag.endswith("script")
-          PY
-          python3 scripts/compact_gitblock.py "$RUNNER_TEMP/gitblock/profile-gitblock.svg" assets/profile-gitblock-horizontal.svg
-          git add -- assets/profile-gitblock-horizontal.svg
-          git diff --cached --quiet && exit 0
+          git diff --quiet -- assets/contributions-lego.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh official Git Block contribution calendar"
+          git add -- assets/contributions-lego.svg
+          git commit -m "chore: refresh LEGO contribution calendar"
           git pull --rebase origin main
           git push origin HEAD:main

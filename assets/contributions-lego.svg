@@ -1,0 +1,496 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-labelledby="title desc">
+<title id="title">Contribuições em peças LEGO horizontais</title>
+<desc id="desc">Calendário de contribuições visíveis de 2025-12-21 a 2026-12-23; total 709. Cada peça representa um dia; cor e altura representam intensidade.</desc>
+<rect x="1" y="1" width="998" height="233" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<defs>
+<g id="brick0">
+<polygon points="14.0,-2.0 8.0,6.0 8.0,8.0 14.0,0.0" fill="#1d2934" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,6.0 -6.0,6.0 -6.0,8.0 8.0,8.0" fill="#24333f" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="0.0,-2.0 14.0,-2.0 8.0,6.0 -6.0,6.0" fill="#344553" stroke="#0d1117" stroke-opacity=".34" stroke-width=".45"/>
+<ellipse cx="1.92" cy="0.37" rx="2.0" ry="1.18" fill="#24333f"/>
+<path d="M-0.08 -1.08V0.27Q1.92 1.77 3.92 0.27V-1.08Z" fill="#1d2934"/>
+<ellipse cx="1.92" cy="-1.08" rx="2" ry="1.18" fill="#536775" stroke="#24333f" stroke-width=".3"/>
+<ellipse cx="8.78" cy="0.37" rx="2.0" ry="1.18" fill="#24333f"/>
+<path d="M6.78 -1.08V0.27Q8.78 1.77 10.78 0.27V-1.08Z" fill="#1d2934"/>
+<ellipse cx="8.78" cy="-1.08" rx="2" ry="1.18" fill="#536775" stroke="#24333f" stroke-width=".3"/>
+<ellipse cx="-1.02" cy="4.29" rx="2.0" ry="1.18" fill="#24333f"/>
+<path d="M-3.02 2.84V4.19Q-1.02 5.69 0.98 4.19V2.84Z" fill="#1d2934"/>
+<ellipse cx="-1.02" cy="2.84" rx="2" ry="1.18" fill="#536775" stroke="#24333f" stroke-width=".3"/>
+<ellipse cx="5.84" cy="4.29" rx="2.0" ry="1.18" fill="#24333f"/>
+<path d="M3.84 2.84V4.19Q5.84 5.69 7.84 4.19V2.84Z" fill="#1d2934"/>
+<ellipse cx="5.84" cy="2.84" rx="2" ry="1.18" fill="#536775" stroke="#24333f" stroke-width=".3"/>
+</g>
+<g id="brick1">
+<polygon points="14.0,-8.0 8.0,0.0 8.0,8.0 14.0,0.0" fill="#187132" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,0.0 -6.0,0.0 -6.0,8.0 8.0,8.0" fill="#239142" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="0.0,-8.0 14.0,-8.0 8.0,0.0 -6.0,0.0" fill="#37b455" stroke="#0d1117" stroke-opacity=".34" stroke-width=".45"/>
+<ellipse cx="1.92" cy="-5.63" rx="2.0" ry="1.18" fill="#239142"/>
+<path d="M-0.08 -7.08V-5.73Q1.92 -4.23 3.92 -5.73V-7.08Z" fill="#187132"/>
+<ellipse cx="1.92" cy="-7.08" rx="2" ry="1.18" fill="#63d17a" stroke="#239142" stroke-width=".3"/>
+<ellipse cx="8.78" cy="-5.63" rx="2.0" ry="1.18" fill="#239142"/>
+<path d="M6.78 -7.08V-5.73Q8.78 -4.23 10.78 -5.73V-7.08Z" fill="#187132"/>
+<ellipse cx="8.78" cy="-7.08" rx="2" ry="1.18" fill="#63d17a" stroke="#239142" stroke-width=".3"/>
+<ellipse cx="-1.02" cy="-1.71" rx="2.0" ry="1.18" fill="#239142"/>
+<path d="M-3.02 -3.16V-1.81Q-1.02 -0.31 0.98 -1.81V-3.16Z" fill="#187132"/>
+<ellipse cx="-1.02" cy="-3.16" rx="2" ry="1.18" fill="#63d17a" stroke="#239142" stroke-width=".3"/>
+<ellipse cx="5.84" cy="-1.71" rx="2.0" ry="1.18" fill="#239142"/>
+<path d="M3.84 -3.16V-1.81Q5.84 -0.31 7.84 -1.81V-3.16Z" fill="#187132"/>
+<ellipse cx="5.84" cy="-3.16" rx="2" ry="1.18" fill="#63d17a" stroke="#239142" stroke-width=".3"/>
+</g>
+<g id="brick2">
+<polygon points="14.0,-8.0 8.0,0.0 8.0,8.0 14.0,0.0" fill="#09598c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,0.0 -6.0,0.0 -6.0,8.0 8.0,8.0" fill="#0573b2" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-16.0 8.0,-8.0 8.0,0.0 14.0,-8.0" fill="#09598c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-8.0 -6.0,-8.0 -6.0,0.0 8.0,0.0" fill="#0573b2" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="0.0,-16.0 14.0,-16.0 8.0,-8.0 -6.0,-8.0" fill="#078fdb" stroke="#0d1117" stroke-opacity=".34" stroke-width=".45"/>
+<ellipse cx="1.92" cy="-13.63" rx="2.0" ry="1.18" fill="#0573b2"/>
+<path d="M-0.08 -15.08V-13.73Q1.92 -12.23 3.92 -13.73V-15.08Z" fill="#09598c"/>
+<ellipse cx="1.92" cy="-15.08" rx="2" ry="1.18" fill="#4ab8f2" stroke="#0573b2" stroke-width=".3"/>
+<ellipse cx="8.78" cy="-13.63" rx="2.0" ry="1.18" fill="#0573b2"/>
+<path d="M6.78 -15.08V-13.73Q8.78 -12.23 10.78 -13.73V-15.08Z" fill="#09598c"/>
+<ellipse cx="8.78" cy="-15.08" rx="2" ry="1.18" fill="#4ab8f2" stroke="#0573b2" stroke-width=".3"/>
+<ellipse cx="-1.02" cy="-9.71" rx="2.0" ry="1.18" fill="#0573b2"/>
+<path d="M-3.02 -11.16V-9.81Q-1.02 -8.31 0.98 -9.81V-11.16Z" fill="#09598c"/>
+<ellipse cx="-1.02" cy="-11.16" rx="2" ry="1.18" fill="#4ab8f2" stroke="#0573b2" stroke-width=".3"/>
+<ellipse cx="5.84" cy="-9.71" rx="2.0" ry="1.18" fill="#0573b2"/>
+<path d="M3.84 -11.16V-9.81Q5.84 -8.31 7.84 -9.81V-11.16Z" fill="#09598c"/>
+<ellipse cx="5.84" cy="-11.16" rx="2" ry="1.18" fill="#4ab8f2" stroke="#0573b2" stroke-width=".3"/>
+</g>
+<g id="brick3">
+<polygon points="14.0,-8.0 8.0,0.0 8.0,8.0 14.0,0.0" fill="#9e790d" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,0.0 -6.0,0.0 -6.0,8.0 8.0,8.0" fill="#c99910" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-16.0 8.0,-8.0 8.0,0.0 14.0,-8.0" fill="#9e790d" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-8.0 -6.0,-8.0 -6.0,0.0 8.0,0.0" fill="#c99910" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-24.0 8.0,-16.0 8.0,-8.0 14.0,-16.0" fill="#9e790d" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-16.0 -6.0,-16.0 -6.0,-8.0 8.0,-8.0" fill="#c99910" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="0.0,-24.0 14.0,-24.0 8.0,-16.0 -6.0,-16.0" fill="#f7bc15" stroke="#0d1117" stroke-opacity=".34" stroke-width=".45"/>
+<ellipse cx="1.92" cy="-21.63" rx="2.0" ry="1.18" fill="#c99910"/>
+<path d="M-0.08 -23.08V-21.73Q1.92 -20.23 3.92 -21.73V-23.08Z" fill="#9e790d"/>
+<ellipse cx="1.92" cy="-23.08" rx="2" ry="1.18" fill="#ffdb57" stroke="#c99910" stroke-width=".3"/>
+<ellipse cx="8.78" cy="-21.63" rx="2.0" ry="1.18" fill="#c99910"/>
+<path d="M6.78 -23.08V-21.73Q8.78 -20.23 10.78 -21.73V-23.08Z" fill="#9e790d"/>
+<ellipse cx="8.78" cy="-23.08" rx="2" ry="1.18" fill="#ffdb57" stroke="#c99910" stroke-width=".3"/>
+<ellipse cx="-1.02" cy="-17.71" rx="2.0" ry="1.18" fill="#c99910"/>
+<path d="M-3.02 -19.16V-17.81Q-1.02 -16.31 0.98 -17.81V-19.16Z" fill="#9e790d"/>
+<ellipse cx="-1.02" cy="-19.16" rx="2" ry="1.18" fill="#ffdb57" stroke="#c99910" stroke-width=".3"/>
+<ellipse cx="5.84" cy="-17.71" rx="2.0" ry="1.18" fill="#c99910"/>
+<path d="M3.84 -19.16V-17.81Q5.84 -16.31 7.84 -17.81V-19.16Z" fill="#9e790d"/>
+<ellipse cx="5.84" cy="-19.16" rx="2" ry="1.18" fill="#ffdb57" stroke="#c99910" stroke-width=".3"/>
+</g>
+<g id="brick4">
+<polygon points="14.0,-8.0 8.0,0.0 8.0,8.0 14.0,0.0" fill="#93202c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,0.0 -6.0,0.0 -6.0,8.0 8.0,8.0" fill="#b9242f" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-16.0 8.0,-8.0 8.0,0.0 14.0,-8.0" fill="#93202c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-8.0 -6.0,-8.0 -6.0,0.0 8.0,0.0" fill="#b9242f" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-24.0 8.0,-16.0 8.0,-8.0 14.0,-16.0" fill="#93202c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-16.0 -6.0,-16.0 -6.0,-8.0 8.0,-8.0" fill="#b9242f" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="14.0,-32.0 8.0,-24.0 8.0,-16.0 14.0,-24.0" fill="#93202c" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="8.0,-24.0 -6.0,-24.0 -6.0,-16.0 8.0,-16.0" fill="#b9242f" stroke="#0d1117" stroke-opacity=".25" stroke-width=".35"/>
+<polygon points="0.0,-32.0 14.0,-32.0 8.0,-24.0 -6.0,-24.0" fill="#ed3d46" stroke="#0d1117" stroke-opacity=".34" stroke-width=".45"/>
+<ellipse cx="1.92" cy="-29.63" rx="2.0" ry="1.18" fill="#b9242f"/>
+<path d="M-0.08 -31.08V-29.73Q1.92 -28.23 3.92 -29.73V-31.08Z" fill="#93202c"/>
+<ellipse cx="1.92" cy="-31.08" rx="2" ry="1.18" fill="#ff747a" stroke="#b9242f" stroke-width=".3"/>
+<ellipse cx="8.78" cy="-29.63" rx="2.0" ry="1.18" fill="#b9242f"/>
+<path d="M6.78 -31.08V-29.73Q8.78 -28.23 10.78 -29.73V-31.08Z" fill="#93202c"/>
+<ellipse cx="8.78" cy="-31.08" rx="2" ry="1.18" fill="#ff747a" stroke="#b9242f" stroke-width=".3"/>
+<ellipse cx="-1.02" cy="-25.71" rx="2.0" ry="1.18" fill="#b9242f"/>
+<path d="M-3.02 -27.16V-25.81Q-1.02 -24.31 0.98 -25.81V-27.16Z" fill="#93202c"/>
+<ellipse cx="-1.02" cy="-27.16" rx="2" ry="1.18" fill="#ff747a" stroke="#b9242f" stroke-width=".3"/>
+<ellipse cx="5.84" cy="-25.71" rx="2.0" ry="1.18" fill="#b9242f"/>
+<path d="M3.84 -27.16V-25.81Q5.84 -24.31 7.84 -25.81V-27.16Z" fill="#93202c"/>
+<ellipse cx="5.84" cy="-27.16" rx="2" ry="1.18" fill="#ff747a" stroke="#b9242f" stroke-width=".3"/>
+</g>
+</defs>
+<g font-family="Poppins, Arial, sans-serif">
+<text x="29" y="34" font-size="20" fill="#f0f6fc" font-weight="600">Contribuições</text>
+<text x="29" y="53" font-size="11" fill="#8b949e" letter-spacing=".8">CALENDÁRIO · 12 MESES</text>
+<text x="972" y="34" text-anchor="end" fill="#58baff" font-size="22" font-weight="600">709</text>
+<text x="972" y="53" text-anchor="end" fill="#8b949e" font-size="11">contribuições visíveis no GitHub</text>
+<text x="90.3" y="77" fill="#8b949e" font-size="11">jan</text>
+<text x="171.8" y="77" fill="#8b949e" font-size="11">fev</text>
+<text x="237.0" y="77" fill="#8b949e" font-size="11">mar</text>
+<text x="302.20000000000005" y="77" fill="#8b949e" font-size="11">abr</text>
+<text x="367.40000000000003" y="77" fill="#8b949e" font-size="11">mai</text>
+<text x="448.90000000000003" y="77" fill="#8b949e" font-size="11">jun</text>
+<text x="514.1" y="77" fill="#8b949e" font-size="11">jul</text>
+<text x="579.3" y="77" fill="#8b949e" font-size="11">ago</text>
+<text x="660.8000000000001" y="77" fill="#8b949e" font-size="11">set</text>
+<text x="726.0" y="77" fill="#8b949e" font-size="11">out</text>
+<text x="807.5" y="77" fill="#8b949e" font-size="11">nov</text>
+<text x="872.7" y="77" fill="#8b949e" font-size="11">dez</text>
+<use xlink:href="#brick0" x="72.0" y="116.0"><title>2025-12-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="88.3" y="116.0"><title>2025-12-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="104.6" y="116.0"><title>2026-01-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="120.9" y="116.0"><title>2026-01-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="137.2" y="116.0"><title>2026-01-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="153.5" y="116.0"><title>2026-01-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="169.8" y="116.0"><title>2026-02-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="186.1" y="116.0"><title>2026-02-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="202.4" y="116.0"><title>2026-02-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="218.7" y="116.0"><title>2026-02-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="235.0" y="116.0"><title>2026-03-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="251.3" y="116.0"><title>2026-03-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="267.6" y="116.0"><title>2026-03-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="283.9" y="116.0"><title>2026-03-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="300.2" y="116.0"><title>2026-03-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="316.5" y="116.0"><title>2026-04-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="332.8" y="116.0"><title>2026-04-12: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="349.1" y="116.0"><title>2026-04-19: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="365.4" y="116.0"><title>2026-04-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="381.7" y="116.0"><title>2026-05-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="398.0" y="116.0"><title>2026-05-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="414.3" y="116.0"><title>2026-05-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="430.6" y="116.0"><title>2026-05-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="446.9" y="116.0"><title>2026-05-31: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="463.2" y="116.0"><title>2026-06-07: 1 contribuição</title></use>
+<use xlink:href="#brick2" x="479.5" y="116.0"><title>2026-06-14: 36 contribuições</title></use>
+<use xlink:href="#brick0" x="495.8" y="116.0"><title>2026-06-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="512.1" y="116.0"><title>2026-06-28: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="528.4" y="116.0"><title>2026-07-05: 2 contribuições</title></use>
+<use xlink:href="#brick1" x="544.7" y="116.0"><title>2026-07-12: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="561.0" y="116.0"><title>2026-07-19: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="577.3" y="116.0"><title>2026-07-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="593.6" y="116.0"><title>2026-08-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="609.9" y="116.0"><title>2026-08-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="626.2" y="116.0"><title>2026-08-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="642.5" y="116.0"><title>2026-08-23: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="658.8" y="116.0"><title>2026-08-30: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="675.1" y="116.0"><title>2026-09-06: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="691.4" y="116.0"><title>2026-09-13: 15 contribuições</title></use>
+<use xlink:href="#brick0" x="707.7" y="116.0"><title>2026-09-20: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="724.0" y="116.0"><title>2026-09-27: 12 contribuições</title></use>
+<use xlink:href="#brick0" x="740.3" y="116.0"><title>2026-10-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="756.6" y="116.0"><title>2026-10-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="772.9" y="116.0"><title>2026-10-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="789.2" y="116.0"><title>2026-10-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="805.5" y="116.0"><title>2026-11-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="821.8" y="116.0"><title>2026-11-08: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="838.1" y="116.0"><title>2026-11-15: 7 contribuições</title></use>
+<use xlink:href="#brick1" x="854.4" y="116.0"><title>2026-11-22: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="870.7" y="116.0"><title>2026-11-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="887.0" y="116.0"><title>2026-12-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="903.3" y="116.0"><title>2026-12-13: 0 contribuições</title></use>
+<use xlink:href="#brick3" x="919.6" y="116.0"><title>2026-12-20: 57 contribuições</title></use>
+<use xlink:href="#brick0" x="66.0" y="126.0"><title>2025-12-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="82.3" y="126.0"><title>2025-12-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="98.6" y="126.0"><title>2026-01-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="114.9" y="126.0"><title>2026-01-12: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="131.2" y="126.0"><title>2026-01-19: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="147.5" y="126.0"><title>2026-01-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="163.8" y="126.0"><title>2026-02-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="180.1" y="126.0"><title>2026-02-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="196.4" y="126.0"><title>2026-02-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="212.7" y="126.0"><title>2026-02-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="229.0" y="126.0"><title>2026-03-02: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="245.3" y="126.0"><title>2026-03-09: 6 contribuições</title></use>
+<use xlink:href="#brick0" x="261.6" y="126.0"><title>2026-03-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="277.9" y="126.0"><title>2026-03-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="294.2" y="126.0"><title>2026-03-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="310.5" y="126.0"><title>2026-04-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="326.8" y="126.0"><title>2026-04-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="343.1" y="126.0"><title>2026-04-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="359.4" y="126.0"><title>2026-04-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="375.7" y="126.0"><title>2026-05-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="392.0" y="126.0"><title>2026-05-11: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="408.3" y="126.0"><title>2026-05-18: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="424.6" y="126.0"><title>2026-05-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="440.9" y="126.0"><title>2026-06-01: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="457.2" y="126.0"><title>2026-06-08: 4 contribuições</title></use>
+<use xlink:href="#brick1" x="473.5" y="126.0"><title>2026-06-15: 6 contribuições</title></use>
+<use xlink:href="#brick0" x="489.8" y="126.0"><title>2026-06-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="506.1" y="126.0"><title>2026-06-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="522.4" y="126.0"><title>2026-07-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="538.7" y="126.0"><title>2026-07-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="555.0" y="126.0"><title>2026-07-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="571.3" y="126.0"><title>2026-07-27: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="587.6" y="126.0"><title>2026-08-03: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="603.9" y="126.0"><title>2026-08-10: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="620.2" y="126.0"><title>2026-08-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="636.5" y="126.0"><title>2026-08-24: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="652.8" y="126.0"><title>2026-08-31: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="669.1" y="126.0"><title>2026-09-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="685.4" y="126.0"><title>2026-09-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="701.7" y="126.0"><title>2026-09-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="718.0" y="126.0"><title>2026-09-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="734.3" y="126.0"><title>2026-10-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="750.6" y="126.0"><title>2026-10-12: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="766.9" y="126.0"><title>2026-10-19: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="783.2" y="126.0"><title>2026-10-26: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="799.5" y="126.0"><title>2026-11-02: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="815.8" y="126.0"><title>2026-11-09: 2 contribuições</title></use>
+<use xlink:href="#brick1" x="832.1" y="126.0"><title>2026-11-16: 5 contribuições</title></use>
+<use xlink:href="#brick1" x="848.4" y="126.0"><title>2026-11-23: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="864.7" y="126.0"><title>2026-11-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="881.0" y="126.0"><title>2026-12-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="897.3" y="126.0"><title>2026-12-14: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="913.6" y="126.0"><title>2026-12-21: 11 contribuições</title></use>
+<use xlink:href="#brick0" x="60.0" y="136.0"><title>2025-12-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="76.3" y="136.0"><title>2025-12-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="92.6" y="136.0"><title>2026-01-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="108.9" y="136.0"><title>2026-01-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="125.2" y="136.0"><title>2026-01-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="141.5" y="136.0"><title>2026-01-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="157.8" y="136.0"><title>2026-02-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="174.1" y="136.0"><title>2026-02-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="190.4" y="136.0"><title>2026-02-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="206.7" y="136.0"><title>2026-02-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="223.0" y="136.0"><title>2026-03-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="239.3" y="136.0"><title>2026-03-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="255.6" y="136.0"><title>2026-03-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="271.9" y="136.0"><title>2026-03-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="288.2" y="136.0"><title>2026-03-31: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="304.5" y="136.0"><title>2026-04-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="320.8" y="136.0"><title>2026-04-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="337.1" y="136.0"><title>2026-04-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="353.4" y="136.0"><title>2026-04-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="369.7" y="136.0"><title>2026-05-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="386.0" y="136.0"><title>2026-05-12: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="402.3" y="136.0"><title>2026-05-19: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="418.6" y="136.0"><title>2026-05-26: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="434.9" y="136.0"><title>2026-06-02: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="451.2" y="136.0"><title>2026-06-09: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="467.5" y="136.0"><title>2026-06-16: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="483.8" y="136.0"><title>2026-06-23: 4 contribuições</title></use>
+<use xlink:href="#brick0" x="500.1" y="136.0"><title>2026-06-30: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="516.4" y="136.0"><title>2026-07-07: 2 contribuições</title></use>
+<use xlink:href="#brick1" x="532.7" y="136.0"><title>2026-07-14: 2 contribuições</title></use>
+<use xlink:href="#brick0" x="549.0" y="136.0"><title>2026-07-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="565.3" y="136.0"><title>2026-07-28: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="581.6" y="136.0"><title>2026-08-04: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="597.9" y="136.0"><title>2026-08-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="614.2" y="136.0"><title>2026-08-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="630.5" y="136.0"><title>2026-08-25: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="646.8" y="136.0"><title>2026-09-01: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="663.1" y="136.0"><title>2026-09-08: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="679.4" y="136.0"><title>2026-09-15: 2 contribuições</title></use>
+<use xlink:href="#brick0" x="695.7" y="136.0"><title>2026-09-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="712.0" y="136.0"><title>2026-09-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="728.3" y="136.0"><title>2026-10-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="744.6" y="136.0"><title>2026-10-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="760.9" y="136.0"><title>2026-10-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="777.2" y="136.0"><title>2026-10-27: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="793.5" y="136.0"><title>2026-11-03: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="809.8" y="136.0"><title>2026-11-10: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="826.1" y="136.0"><title>2026-11-17: 4 contribuições</title></use>
+<use xlink:href="#brick1" x="842.4" y="136.0"><title>2026-11-24: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="858.7" y="136.0"><title>2026-12-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="875.0" y="136.0"><title>2026-12-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="891.3" y="136.0"><title>2026-12-15: 0 contribuições</title></use>
+<use xlink:href="#brick4" x="907.6" y="136.0"><title>2026-12-22: 117 contribuições</title></use>
+<use xlink:href="#brick0" x="54.0" y="146.0"><title>2025-12-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="70.3" y="146.0"><title>2025-12-31: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="86.6" y="146.0"><title>2026-01-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="102.9" y="146.0"><title>2026-01-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="119.2" y="146.0"><title>2026-01-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="135.5" y="146.0"><title>2026-01-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="151.8" y="146.0"><title>2026-02-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="168.1" y="146.0"><title>2026-02-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="184.4" y="146.0"><title>2026-02-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="200.7" y="146.0"><title>2026-02-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="217.0" y="146.0"><title>2026-03-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="233.3" y="146.0"><title>2026-03-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="249.6" y="146.0"><title>2026-03-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="265.9" y="146.0"><title>2026-03-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="282.2" y="146.0"><title>2026-04-01: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="298.5" y="146.0"><title>2026-04-08: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="314.8" y="146.0"><title>2026-04-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="331.1" y="146.0"><title>2026-04-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="347.4" y="146.0"><title>2026-04-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="363.7" y="146.0"><title>2026-05-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="380.0" y="146.0"><title>2026-05-13: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="396.3" y="146.0"><title>2026-05-20: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="412.6" y="146.0"><title>2026-05-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="428.9" y="146.0"><title>2026-06-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="445.2" y="146.0"><title>2026-06-10: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="461.5" y="146.0"><title>2026-06-17: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="477.8" y="146.0"><title>2026-06-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="494.1" y="146.0"><title>2026-07-01: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="510.4" y="146.0"><title>2026-07-08: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="526.7" y="146.0"><title>2026-07-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="543.0" y="146.0"><title>2026-07-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="559.3" y="146.0"><title>2026-07-29: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="575.6" y="146.0"><title>2026-08-05: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="591.9" y="146.0"><title>2026-08-12: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="608.2" y="146.0"><title>2026-08-19: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="624.5" y="146.0"><title>2026-08-26: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="640.8" y="146.0"><title>2026-09-02: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="657.1" y="146.0"><title>2026-09-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="673.4" y="146.0"><title>2026-09-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="689.7" y="146.0"><title>2026-09-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="706.0" y="146.0"><title>2026-09-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="722.3" y="146.0"><title>2026-10-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="738.6" y="146.0"><title>2026-10-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="754.9" y="146.0"><title>2026-10-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="771.2" y="146.0"><title>2026-10-28: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="787.5" y="146.0"><title>2026-11-04: 3 contribuições</title></use>
+<use xlink:href="#brick1" x="803.8" y="146.0"><title>2026-11-11: 2 contribuições</title></use>
+<use xlink:href="#brick1" x="820.1" y="146.0"><title>2026-11-18: 10 contribuições</title></use>
+<use xlink:href="#brick1" x="836.4" y="146.0"><title>2026-11-25: 10 contribuições</title></use>
+<use xlink:href="#brick0" x="852.7" y="146.0"><title>2026-12-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="869.0" y="146.0"><title>2026-12-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="885.3" y="146.0"><title>2026-12-16: 0 contribuições</title></use>
+<use xlink:href="#brick4" x="901.6" y="146.0"><title>2026-12-23: 103 contribuições</title></use>
+<use xlink:href="#brick0" x="48.0" y="156.0"><title>2025-12-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="64.3" y="156.0"><title>2026-01-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="80.6" y="156.0"><title>2026-01-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="96.9" y="156.0"><title>2026-01-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="113.2" y="156.0"><title>2026-01-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="129.5" y="156.0"><title>2026-01-29: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="145.8" y="156.0"><title>2026-02-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="162.1" y="156.0"><title>2026-02-12: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="178.4" y="156.0"><title>2026-02-19: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="194.7" y="156.0"><title>2026-02-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="211.0" y="156.0"><title>2026-03-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="227.3" y="156.0"><title>2026-03-12: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="243.6" y="156.0"><title>2026-03-19: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="259.9" y="156.0"><title>2026-03-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="276.2" y="156.0"><title>2026-04-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="292.5" y="156.0"><title>2026-04-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="308.8" y="156.0"><title>2026-04-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="325.1" y="156.0"><title>2026-04-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="341.4" y="156.0"><title>2026-04-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="357.7" y="156.0"><title>2026-05-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="374.0" y="156.0"><title>2026-05-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="390.3" y="156.0"><title>2026-05-21: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="406.6" y="156.0"><title>2026-05-28: 2 contribuições</title></use>
+<use xlink:href="#brick1" x="422.9" y="156.0"><title>2026-06-04: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="439.2" y="156.0"><title>2026-06-11: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="455.5" y="156.0"><title>2026-06-18: 10 contribuições</title></use>
+<use xlink:href="#brick0" x="471.8" y="156.0"><title>2026-06-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="488.1" y="156.0"><title>2026-07-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="504.4" y="156.0"><title>2026-07-09: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="520.7" y="156.0"><title>2026-07-16: 1 contribuição</title></use>
+<use xlink:href="#brick1" x="537.0" y="156.0"><title>2026-07-23: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="553.3" y="156.0"><title>2026-07-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="569.6" y="156.0"><title>2026-08-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="585.9" y="156.0"><title>2026-08-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="602.2" y="156.0"><title>2026-08-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="618.5" y="156.0"><title>2026-08-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="634.8" y="156.0"><title>2026-09-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="651.1" y="156.0"><title>2026-09-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="667.4" y="156.0"><title>2026-09-17: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="683.7" y="156.0"><title>2026-09-24: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="700.0" y="156.0"><title>2026-10-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="716.3" y="156.0"><title>2026-10-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="732.6" y="156.0"><title>2026-10-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="748.9" y="156.0"><title>2026-10-22: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="765.2" y="156.0"><title>2026-10-29: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="781.5" y="156.0"><title>2026-11-05: 5 contribuições</title></use>
+<use xlink:href="#brick0" x="797.8" y="156.0"><title>2026-11-12: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="814.1" y="156.0"><title>2026-11-19: 7 contribuições</title></use>
+<use xlink:href="#brick1" x="830.4" y="156.0"><title>2026-11-26: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="846.7" y="156.0"><title>2026-12-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="863.0" y="156.0"><title>2026-12-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="879.3" y="156.0"><title>2026-12-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="42.0" y="166.0"><title>2025-12-26: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="58.3" y="166.0"><title>2026-01-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="74.6" y="166.0"><title>2026-01-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="90.9" y="166.0"><title>2026-01-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="107.2" y="166.0"><title>2026-01-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="123.5" y="166.0"><title>2026-01-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="139.8" y="166.0"><title>2026-02-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="156.1" y="166.0"><title>2026-02-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="172.4" y="166.0"><title>2026-02-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="188.7" y="166.0"><title>2026-02-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="205.0" y="166.0"><title>2026-03-06: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="221.3" y="166.0"><title>2026-03-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="237.6" y="166.0"><title>2026-03-20: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="253.9" y="166.0"><title>2026-03-27: 3 contribuições</title></use>
+<use xlink:href="#brick0" x="270.2" y="166.0"><title>2026-04-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="286.5" y="166.0"><title>2026-04-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="302.8" y="166.0"><title>2026-04-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="319.1" y="166.0"><title>2026-04-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="335.4" y="166.0"><title>2026-05-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="351.7" y="166.0"><title>2026-05-08: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="368.0" y="166.0"><title>2026-05-15: 3 contribuições</title></use>
+<use xlink:href="#brick1" x="384.3" y="166.0"><title>2026-05-22: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="400.6" y="166.0"><title>2026-05-29: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="416.9" y="166.0"><title>2026-06-05: 10 contribuições</title></use>
+<use xlink:href="#brick1" x="433.2" y="166.0"><title>2026-06-12: 8 contribuições</title></use>
+<use xlink:href="#brick0" x="449.5" y="166.0"><title>2026-06-19: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="465.8" y="166.0"><title>2026-06-26: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="482.1" y="166.0"><title>2026-07-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="498.4" y="166.0"><title>2026-07-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="514.7" y="166.0"><title>2026-07-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="531.0" y="166.0"><title>2026-07-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="547.3" y="166.0"><title>2026-07-31: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="563.6" y="166.0"><title>2026-08-07: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="579.9" y="166.0"><title>2026-08-14: 8 contribuições</title></use>
+<use xlink:href="#brick0" x="596.2" y="166.0"><title>2026-08-21: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="612.5" y="166.0"><title>2026-08-28: 14 contribuições</title></use>
+<use xlink:href="#brick0" x="628.8" y="166.0"><title>2026-09-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="645.1" y="166.0"><title>2026-09-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="661.4" y="166.0"><title>2026-09-18: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="677.7" y="166.0"><title>2026-09-25: 19 contribuições</title></use>
+<use xlink:href="#brick0" x="694.0" y="166.0"><title>2026-10-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="710.3" y="166.0"><title>2026-10-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="726.6" y="166.0"><title>2026-10-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="742.9" y="166.0"><title>2026-10-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="759.2" y="166.0"><title>2026-10-30: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="775.5" y="166.0"><title>2026-11-06: 10 contribuições</title></use>
+<use xlink:href="#brick0" x="791.8" y="166.0"><title>2026-11-13: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="808.1" y="166.0"><title>2026-11-20: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="824.4" y="166.0"><title>2026-11-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="840.7" y="166.0"><title>2026-12-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="857.0" y="166.0"><title>2026-12-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="873.3" y="166.0"><title>2026-12-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="36.0" y="176.0"><title>2025-12-27: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="52.3" y="176.0"><title>2026-01-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="68.6" y="176.0"><title>2026-01-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="84.9" y="176.0"><title>2026-01-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="101.2" y="176.0"><title>2026-01-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="117.5" y="176.0"><title>2026-01-31: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="133.8" y="176.0"><title>2026-02-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="150.1" y="176.0"><title>2026-02-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="166.4" y="176.0"><title>2026-02-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="182.7" y="176.0"><title>2026-02-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="199.0" y="176.0"><title>2026-03-07: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="215.3" y="176.0"><title>2026-03-14: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="231.6" y="176.0"><title>2026-03-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="247.9" y="176.0"><title>2026-03-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="264.2" y="176.0"><title>2026-04-04: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="280.5" y="176.0"><title>2026-04-11: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="296.8" y="176.0"><title>2026-04-18: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="313.1" y="176.0"><title>2026-04-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="329.4" y="176.0"><title>2026-05-02: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="345.7" y="176.0"><title>2026-05-09: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="362.0" y="176.0"><title>2026-05-16: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="378.3" y="176.0"><title>2026-05-23: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="394.6" y="176.0"><title>2026-05-30: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="410.9" y="176.0"><title>2026-06-06: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="427.2" y="176.0"><title>2026-06-13: 19 contribuições</title></use>
+<use xlink:href="#brick0" x="443.5" y="176.0"><title>2026-06-20: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="459.8" y="176.0"><title>2026-06-27: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="476.1" y="176.0"><title>2026-07-04: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="492.4" y="176.0"><title>2026-07-11: 4 contribuições</title></use>
+<use xlink:href="#brick1" x="508.7" y="176.0"><title>2026-07-18: 1 contribuição</title></use>
+<use xlink:href="#brick0" x="525.0" y="176.0"><title>2026-07-25: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="541.3" y="176.0"><title>2026-08-01: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="557.6" y="176.0"><title>2026-08-08: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="573.9" y="176.0"><title>2026-08-15: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="590.2" y="176.0"><title>2026-08-22: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="606.5" y="176.0"><title>2026-08-29: 7 contribuições</title></use>
+<use xlink:href="#brick0" x="622.8" y="176.0"><title>2026-09-05: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="639.1" y="176.0"><title>2026-09-12: 10 contribuições</title></use>
+<use xlink:href="#brick0" x="655.4" y="176.0"><title>2026-09-19: 0 contribuições</title></use>
+<use xlink:href="#brick2" x="671.7" y="176.0"><title>2026-09-26: 49 contribuições</title></use>
+<use xlink:href="#brick0" x="688.0" y="176.0"><title>2026-10-03: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="704.3" y="176.0"><title>2026-10-10: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="720.6" y="176.0"><title>2026-10-17: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="736.9" y="176.0"><title>2026-10-24: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="753.2" y="176.0"><title>2026-10-31: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="769.5" y="176.0"><title>2026-11-07: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="785.8" y="176.0"><title>2026-11-14: 4 contribuições</title></use>
+<use xlink:href="#brick0" x="802.1" y="176.0"><title>2026-11-21: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="818.4" y="176.0"><title>2026-11-28: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="834.7" y="176.0"><title>2026-12-05: 0 contribuições</title></use>
+<use xlink:href="#brick0" x="851.0" y="176.0"><title>2026-12-12: 0 contribuições</title></use>
+<use xlink:href="#brick1" x="867.3" y="176.0"><title>2026-12-19: 16 contribuições</title></use>
+<text x="30" y="210" fill="#8b949e" font-size="10">Cada peça representa um dia · altura e cor seguem a intensidade do GitHub</text>
+<text x="817" y="210" font-size="10" fill="#8b949e">Menos</text>
+<rect x="853" y="201" width="12" height="12" rx="2" fill="#344553"/>
+<rect x="868" y="201" width="12" height="12" rx="2" fill="#37b455"/>
+<rect x="883" y="201" width="12" height="12" rx="2" fill="#078fdb"/>
+<rect x="898" y="201" width="12" height="12" rx="2" fill="#f7bc15"/>
+<rect x="913" y="201" width="12" height="12" rx="2" fill="#ed3d46"/>
+<text x="970" y="210" text-anchor="end" font-size="10" fill="#8b949e">Mais</text></g></svg>

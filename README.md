@@ -54,10 +54,10 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
       <a href="https://github.com/Voltz-Corp/Projetos-6-Saltim">Repositório</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Taverna-Hub/projeto-grafos">Grafos — Recife</a></h3>
-      <p>Modelagem da malha urbana do Recife, análise de conectividade e rotas, visualizações interativas e comparação de desempenho de algoritmos.</p>
-      <p><code>Python</code> <code>BFS/DFS</code> <code>Dijkstra</code> <code>Bellman-Ford</code></p>
-      <a href="https://github.com/Taverna-Hub/projeto-grafos">Repositório</a>
+      <h3><a href="https://github.com/Taverna-Hub/Kreature">Kreature</a></h3>
+      <p>Aplicação de finanças pessoais com gestão de contas, despesas, investimentos, planejamento e importação de extratos, com autenticação e isolamento dos dados por usuário.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
+      <a href="https://github.com/Taverna-Hub/Kreature">Repositório</a>
     </td>
   </tr>
 </table>

@@ -4,13 +4,18 @@
 
 ## <img width="34" alt="Logo Lima" src="./assets/lima-white-tilt.svg"> Sobre Mim
 
+<table width="100%">
+  <tr>
+    <td width="69%" valign="middle">
 <p align="justify">Graduando em <strong>Ciência da Computação</strong> na <a href="https://github.com/CESARBR">CESAR School</a>, com mobilidade acadêmica concluída na <a href="https://www.ualg.pt/">Universidade do Algarve</a>, em Portugal.</p>
 
 <p align="justify">Atualmente, atuo em <strong>Engenharia de Dados na Visagio</strong>, desenvolvendo e modernizando pipelines e processos ETL/ELT com Databricks, PySpark e SQL. Tenho interesse em ciência de dados, aprendizado de máquina e desenvolvimento de produtos.</p>
-
-<div align="center">
-<img width="240" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
-</div>
+    </td>
+    <td width="31%" align="center" valign="middle">
+      <img width="170" alt="Fusquinha" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
+    </td>
+  </tr>
+</table>
 
 <p>
   <a href="https://www.linkedin.com/in/thomazrlima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>

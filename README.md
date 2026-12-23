@@ -1,20 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=0494EA&center=true&vCenter=true&width=940&lines=Thomaz+Lima;Engenharia+de+Dados;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Thomaz Lima · Engenharia de Dados · Ciência da Computação" width="80%" align="middle"/>
+  <img src="./assets/profile-header.svg" width="100%" alt="Thomaz Lima — Engenharia de Dados e Ciência da Computação, Recife, Brasil" />
 </div>
 
 ## <img width="45" alt="about" src="https://i.pinimg.com/474x/1b/a5/e5/1ba5e5344af0439e8fb0bf6aca6fc2e2.jpg"> Sobre Mim
 
 <img align="right" width="300" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
-
-```python
-class ThomazLima:
-    name = "Thomaz Rodrigues Lima"
-    education = "Ciência da Computação | CESAR School"
-    exchange = "Universidade do Algarve (2025)"
-    field = "Engenharia de Dados"
-    interests = ["Data Science", "Machine Learning",
-                 "Software Engineering"]
-```
 
 Graduando em **Ciência da Computação** na [CESAR School](https://github.com/CESARBR), com mobilidade acadêmica concluída na [Universidade do Algarve](https://www.ualg.pt/), em Portugal.
 

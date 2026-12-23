@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Thomaz Lima — Engenharia de Dados e Ciência da Computação, Recife, Brasil" />
+  <a href="https://thomazrlima.github.io/"><img src="./assets/profile-header.svg" width="100%" alt="Thomaz Lima — Engenharia de Dados e Ciência da Computação, Recife, Brasil" /></a>
 </div>
 
 ## <img width="34" alt="Logo Lima" src="./assets/lima-white-tilt.svg"> Sobre Mim
@@ -12,6 +12,7 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 <p>
   <a href="https://www.linkedin.com/in/thomazrlima/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://thomazrlima.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0494EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
   <a href="https://github.com/Thomazrlima?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 </p>
 
@@ -21,13 +22,12 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 <div align="center">
   <h3>📊 Engenharia de Dados & Cloud</h3>
-  <img src="https://skillicons.dev/icons?i=python,azure" alt="Python, Azure" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/databricks-dark.svg" width="48" height="48" alt="Databricks" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pyspark-dark.svg" width="48" height="48" alt="PySpark" />
-  <img src="./assets/adf-tile.svg" width="48" height="48" alt="Azure Data Factory" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sparksql-dark.svg" width="48" height="48" alt="Spark SQL" />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL, SQLite" />
-  
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,azure" alt="Python, PostgreSQL, MySQL, SQLite, Azure" />
+  <img src="./assets/adf-tile.svg" width="48" height="48" alt="Azure Data Factory" />
+
   <h3>📈 Ciência de Dados & Analytics</h3>
   <img src="https://skillicons.dev/icons?i=r" alt="R" />
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="48" height="48" alt="Pandas" />
@@ -56,15 +56,11 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 ## <div align="center">📊 Estatísticas do GitHub</div>
 
 <div align="center">
-  <br>
   <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
   <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=dark&background=0D1117&ring=0494EA&fire=0494EA&currStreakLabel=0494EA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=30363D" width="51%" alt="GitHub Streak" />
-  
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&langs_count=8&layout=compact&card_width=540" alt="Most Used Languages" />
   
   <br><br>
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Thomazrlima&custom_title=Atividade%20no%20GitHub&bg_color=0D1117&color=C9D1D9&line=0494EA&point=66C5FF&area_color=0494EA&title_color=0494EA&area=true" width="95%" alt="Activity Graph">
@@ -75,6 +71,6 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 <div align="center">
   <br>
   <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python para Ciência de Dados" />
-  <img src="https://img.shields.io/badge/Azure-Data%20Engineering-0494EA?style=for-the-badge" alt="Azure para Engenharia de Dados" />
+  <img src="https://img.shields.io/badge/Databricks-Data%20Engineering-0494EA?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks para Engenharia de Dados" />
   <img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL e Bancos de Dados" />
 </div>

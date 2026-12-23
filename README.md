@@ -1,12 +1,12 @@
 <div align="center">
   <img src="./assets/flame.svg" alt="" width="16px" align="left"/>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Ol%C3%A1%2C+eu+sou+Thomaz!;Bem-vindo+ao+meu+perfil!" alt="Typing Animation" width="80%" align="middle"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=0494EA&center=true&vCenter=true&width=940&lines=Ol%C3%A1%2C+eu+sou+Thomaz!;Bem-vindo+ao+meu+perfil!" alt="Typing Animation" width="80%" align="middle"/>
   <img src="./assets/flame.svg" alt="" width="16px" align="right"/>
 </div>
 
 ## Sobre mim
 
-<img align="right" width="260" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
+<img align="right" width="300" alt="Animação decorativa" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjlxd2YwYjFsb21lcTNhOGdwbzFpcDl2YzQ0aGVkMjRyNTkzNGkyNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qT8XPCy5dqjsc/giphy.gif" />
 
 ```python
 class ThomazLima:
@@ -29,81 +29,42 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 ---
 
-## <div align="center">🌟 Projetos em destaque</div>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Thomazrlima/apex-reader">APEX Reader</a></h3>
-      <p>Leitor digital do meu mangá original, com interface responsiva, seis idiomas, navegação por capítulos e distribuição otimizada das páginas.</p>
-      <p><code>JavaScript</code> <code>HTML/CSS</code> <code>Python</code> <code>WebP</code></p>
-      <a href="https://github.com/Thomazrlima/apex-reader">Repositório</a> · <a href="https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site">Ler APEX</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Taverna-Hub/Projeto-AVD">Pipeline Meteorológico — INMET</a></h3>
-      <p>Pipeline de dados meteorológicos de Pernambuco, da ingestão e armazenamento à previsão de temperatura horária e visualização em dashboards interativos.</p>
-      <p><code>FastAPI</code> <code>MinIO</code> <code>PostgreSQL</code> <code>MLflow</code> <code>Docker</code></p>
-      <a href="https://github.com/Taverna-Hub/Projeto-AVD">Repositório</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Voltz-Corp/Projetos-6-Saltim">Saltim Café</a></h3>
-      <p>Plataforma de gestão operacional com estoque, vendas, compras, dashboards, relatórios e previsão de criticidade de reposição.</p>
-      <p><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>MLflow</code></p>
-      <a href="https://github.com/Voltz-Corp/Projetos-6-Saltim">Repositório</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Taverna-Hub/Kreature">Kreature</a></h3>
-      <p>Aplicação de finanças pessoais com gestão de contas, despesas, investimentos, planejamento e importação de extratos, com autenticação e isolamento dos dados por usuário.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
-      <a href="https://github.com/Taverna-Hub/Kreature">Repositório</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## <div align="center">🛠️ Skills & tecnologias</div>
+## <div align="center">🛠️ Stack de Dados & Tecnologias</div>
 
 <div align="center">
-  <h3>Engenharia de Dados & Cloud</h3>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
-  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge" alt="Azure Data Factory" />
+  <h3>📊 Engenharia de Dados & Cloud</h3>
+  <img src="https://skillicons.dev/icons?i=python,azure" alt="Python, Azure" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/databricks-dark.svg" width="48" height="48" alt="Databricks" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pyspark-dark.svg" width="48" height="48" alt="PySpark" />
+  <img src="./assets/adf-tile.svg" width="48" height="48" alt="Azure Data Factory" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sparksql-dark.svg" width="48" height="48" alt="Spark SQL" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL, SQLite" />
+  
+  <br><br>
+  <h3>📈 Ciência de Dados & Analytics</h3>
+  <img src="https://skillicons.dev/icons?i=r" alt="R" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/scikitlearn-dark.svg" width="48" height="48" alt="Scikit-learn" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/matplotlib-dark.svg" width="48" height="48" alt="Matplotlib" />
+  <img src="./assets/powerbi-tile.svg" width="48" height="48" alt="Power BI" />
+
+  <br><br>
+  <h3>💻 Desenvolvimento & Ferramentas</h3>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,java,spring,django,fastapi" alt="Git, GitHub, Docker, GitHub Actions, Java, Spring, Django, FastAPI" />
   <br>
-  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-526B87?style=for-the-badge" alt="ETL / ELT" />
-  <img src="https://img.shields.io/badge/Lakehouse-526B87?style=for-the-badge" alt="Lakehouse" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
-  <h3>Ciência de Dados & Analytics</h3>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-
-  <h3>Desenvolvimento & ferramentas</h3>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-
-  <h3>📚 Learning / Aprofundando</h3>
-  <img src="https://img.shields.io/badge/MLOps-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLOps" />
-  <img src="https://img.shields.io/badge/Arquitetura%20Lakehouse-FF3621?style=for-the-badge" alt="Arquitetura Lakehouse" />
-  <img src="https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o%20de%20dados-0078D4?style=for-the-badge" alt="Orquestração de dados" />
-  <img src="https://img.shields.io/badge/IA%20aplicada-7B61FF?style=for-the-badge" alt="IA aplicada" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,c,cpp" alt="HTML, CSS, JavaScript, TypeScript, React, C, C++" />
+  
+  <br><br>
+  <h3>📚 Estudando Atualmente</h3>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mlflow-dark.svg" width="48" height="48" alt="MLflow / MLOps" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/delta-dark.svg" width="48" height="48" alt="Delta Lake" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gemini-dark.svg" width="48" height="48" alt="Gemini / IA aplicada" />
+  <br>
+  <sub>MLOps · Arquitetura Lakehouse · Orquestração de dados · IA aplicada</sub>
 </div>
+
+<!-- Ícones: Skill Icons (tandpfun e LelouchFR, MIT), Azure Data Factory (Devicon), Power BI (Microsoft PowerBI-Icons, CC BY 4.0). -->
 
 ---
 
@@ -111,16 +72,44 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 <div align="center">
   <br>
-  <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
+  <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=radical&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=radical" width="51%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=dark&background=0D1117&ring=0494EA&fire=0494EA&currStreakLabel=0494EA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=30363D" width="51%" alt="GitHub Streak" />
   
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thomazrlima&theme=radical&langs_count=8&layout=compact&card_width=540" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&langs_count=8&layout=compact&card_width=540" alt="Most Used Languages" />
   
   <br><br>
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Thomazrlima&custom_title=Atividade%20no%20GitHub&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area_color=FE428E&title_color=FE428E&area=true" width="95%" alt="Activity Graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Thomazrlima&custom_title=Atividade%20no%20GitHub&bg_color=0D1117&color=C9D1D9&line=0494EA&point=66C5FF&area_color=0494EA&title_color=0494EA&area=true" width="95%" alt="Activity Graph">
 </div>
 
+---
+
+## <div align="center">🌟 Projetos em Destaque</div>
+
+<div align="center">
+  <a href="https://github.com/Thomazrlima/apex-reader" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thomazrlima&repo=apex-reader&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" width="49%" alt="APEX Reader"/>
+  </a>
+  <a href="https://github.com/Taverna-Hub/Kreature" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Taverna-Hub&repo=Kreature&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" width="49%" alt="Kreature"/>
+  </a>
+  <br><br>
+  <a href="https://github.com/Voltz-Corp/Projetos-6-Saltim" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Voltz-Corp&repo=Projetos-6-Saltim&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" width="49%" alt="Saltim Café"/>
+  </a>
+  <a href="https://github.com/Taverna-Hub/Projeto-AVD" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Taverna-Hub&repo=Projeto-AVD&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" width="49%" alt="Pipeline Meteorológico — INMET"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <br>
+  <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python para Ciência de Dados" />
+  <img src="https://img.shields.io/badge/Azure-Data%20Engineering-0494EA?style=for-the-badge" alt="Azure para Engenharia de Dados" />
+  <img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL e Bancos de Dados" />
+</div>

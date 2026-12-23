@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/animated-flame-01.gif" width="16px" align="left"/>
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Olá,+eu+sou+Thomaz!;Bem-vindo+ao+meu+perfil!;" alt="Typing Animation" width="80%" align="middle"/>
-  <img src="./assets/animated-flame-01.gif" width="16px" align="right"/>
+  <img src="./assets/flame.svg" alt="" width="16px" align="left"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Ol%C3%A1%2C+eu+sou+Thomaz!;Bem-vindo+ao+meu+perfil!" alt="Typing Animation" width="80%" align="middle"/>
+  <img src="./assets/flame.svg" width="16px" align="right"/>
 </div>
 
 ## <img width="45" alt="about" src="https://i.pinimg.com/474x/1b/a5/e5/1ba5e5344af0439e8fb0bf6aca6fc2e2.jpg"> Sobre Mim
@@ -48,7 +48,7 @@ class ThomazLima:
 
 <div align="center">
   <br>
-  <img src="https://github-profile-trophy.vercel.app/?username=Thomazrlima&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
+  <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
   <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=radical&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
@@ -58,7 +58,7 @@ class ThomazLima:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thomazrlima&theme=radical&langs_count=8&layout=compact&card_width=540" alt="Most Used Languages" />
   
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thomazrlima&custom_title=Atividade+no+GitHub&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area_color=FE428E&title_color=FE428E&area=true" width="95%" alt="Activity Graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Thomazrlima&custom_title=Atividade%20no%20GitHub&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area_color=FE428E&title_color=FE428E&area=true" width="95%" alt="Activity Graph">
 </div>
 
 ---
@@ -79,8 +79,8 @@ class ThomazLima:
 <div align="center">
   
   <br>
-  <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-Statistical%20Analysis-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python para Ciência de Dados" />
+  <img src="https://img.shields.io/badge/R-Statistical%20Analysis-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R para Análise Estatística" />
+  <img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL e Bancos de Dados" />
   
 </div>

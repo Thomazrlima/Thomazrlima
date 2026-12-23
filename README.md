@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=0494EA&center=true&vCenter=true&width=940&lines=Ol%C3%A1%2C+eu+sou+Thomaz!;Bem-vindo+ao+meu+perfil!" alt="Typing Animation" width="80%" align="middle"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=2800&pause=1000&color=0494EA&center=true&vCenter=true&width=940&lines=Thomaz+Lima;Engenharia+de+Dados;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Thomaz Lima · Engenharia de Dados · Ciência da Computação" width="80%" align="middle"/>
 </div>
 
 ## <img width="45" alt="about" src="https://i.pinimg.com/474x/1b/a5/e5/1ba5e5344af0439e8fb0bf6aca6fc2e2.jpg"> Sobre Mim
@@ -67,7 +67,7 @@ Atuo em **Engenharia de Dados**, desenvolvendo e modernizando pipelines, process
 
 <div align="center">
   <br>
-  <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
+  <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
   <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />

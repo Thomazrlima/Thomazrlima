@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/contributions-3d.yml'
+      - 'scripts/compact_gitblock.py'
 
 permissions:
   contents: read
@@ -63,9 +64,9 @@ jobs:
           assert root.tag.endswith("svg") and src.stat().st_size > 10000
           for element in root.iter():
               assert not element.tag.endswith("script")
-          Path("assets/profile-gitblock.svg").write_bytes(src.read_bytes())
           PY
-          git add -- assets/profile-gitblock.svg
+          python3 scripts/compact_gitblock.py "$RUNNER_TEMP/gitblock/profile-gitblock.svg" assets/profile-gitblock-horizontal.svg
+          git add -- assets/profile-gitblock-horizontal.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

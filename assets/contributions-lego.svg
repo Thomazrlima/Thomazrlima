@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-labelledby="title desc">
 <title id="title">Contribuições em peças LEGO horizontais</title>
-<desc id="desc">Calendário de contribuições visíveis de 2025-12-28 a 2026-12-28; total 1486. Cada peça representa um dia; cor e altura representam intensidade.</desc>
+<desc id="desc">Calendário de contribuições visíveis de 2025-12-28 a 2026-12-29; total 1671. Cada peça representa um dia; cor e altura representam intensidade.</desc>
 <rect x="1" y="1" width="998" height="233" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <defs>
 <g id="brick0">
@@ -104,7 +104,7 @@
 <g font-family="Poppins, Arial, sans-serif">
 <text x="29" y="34" font-size="20" fill="#f0f6fc" font-weight="600">Contribuições</text>
 <text x="29" y="53" font-size="11" fill="#8b949e" letter-spacing=".8">CALENDÁRIO · 12 MESES</text>
-<text x="972" y="34" text-anchor="end" fill="#58baff" font-size="22" font-weight="600">1.486</text>
+<text x="972" y="34" text-anchor="end" fill="#58baff" font-size="22" font-weight="600">1.671</text>
 <text x="972" y="53" text-anchor="end" fill="#8b949e" font-size="11">contribuições visíveis no GitHub</text>
 <text x="74.0" y="77" fill="#8b949e" font-size="11">jan</text>
 <text x="155.5" y="77" fill="#8b949e" font-size="11">fev</text>
@@ -223,7 +223,7 @@
 <use xlink:href="#brick0" x="864.7" y="126.0"><title>2026-12-07: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="881.0" y="126.0"><title>2026-12-14: 0 contribuições</title></use>
 <use xlink:href="#brick1" x="897.3" y="126.0"><title>2026-12-21: 11 contribuições</title></use>
-<use xlink:href="#brick3" x="913.6" y="126.0"><title>2026-12-28: 123 contribuições</title></use>
+<use xlink:href="#brick4" x="913.6" y="126.0"><title>2026-12-28: 215 contribuições</title></use>
 <use xlink:href="#brick0" x="60.0" y="136.0"><title>2025-12-30: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="76.3" y="136.0"><title>2026-01-06: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="92.6" y="136.0"><title>2026-01-13: 0 contribuições</title></use>
@@ -276,6 +276,7 @@
 <use xlink:href="#brick0" x="858.7" y="136.0"><title>2026-12-08: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="875.0" y="136.0"><title>2026-12-15: 0 contribuições</title></use>
 <use xlink:href="#brick3" x="891.3" y="136.0"><title>2026-12-22: 117 contribuições</title></use>
+<use xlink:href="#brick2" x="907.6" y="136.0"><title>2026-12-29: 93 contribuições</title></use>
 <use xlink:href="#brick0" x="54.0" y="146.0"><title>2025-12-31: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="70.3" y="146.0"><title>2026-01-07: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="86.6" y="146.0"><title>2026-01-14: 0 contribuições</title></use>
@@ -470,7 +471,7 @@
 <use xlink:href="#brick0" x="606.5" y="176.0"><title>2026-09-05: 0 contribuições</title></use>
 <use xlink:href="#brick1" x="622.8" y="176.0"><title>2026-09-12: 10 contribuições</title></use>
 <use xlink:href="#brick0" x="639.1" y="176.0"><title>2026-09-19: 0 contribuições</title></use>
-<use xlink:href="#brick2" x="655.4" y="176.0"><title>2026-09-26: 49 contribuições</title></use>
+<use xlink:href="#brick1" x="655.4" y="176.0"><title>2026-09-26: 49 contribuições</title></use>
 <use xlink:href="#brick0" x="671.7" y="176.0"><title>2026-10-03: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="688.0" y="176.0"><title>2026-10-10: 0 contribuições</title></use>
 <use xlink:href="#brick0" x="704.3" y="176.0"><title>2026-10-17: 0 contribuições</title></use>

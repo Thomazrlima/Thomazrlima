@@ -61,7 +61,7 @@
   <img src="https://trophy.ryglcloud.net/?username=Thomazrlima&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" />
   
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Thomazrlima&theme=github_dark&title_color=0494ea&icon_color=0494ea&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&show_icons=true&count_private=true" width="48%" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=Thomazrlima&theme=dark&background=0D1117&ring=0494EA&fire=0494EA&currStreakLabel=0494EA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=30363D" width="51%" alt="GitHub Streak" />
   
   <br><br>
